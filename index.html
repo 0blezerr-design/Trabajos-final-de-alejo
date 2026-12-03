@@ -5,14 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Granphel Web|inicio</title>
     <link rel="stylesheet" href="estilos.css">
-</head>
-<body>
     <!-- ahora vamos a empezar con el encabezado de la pagina, que seria la estructura visual -->
      <h1>
         <!--Creamos este apartado,Que pueda navegar entre los otros apartados  -->
         Granphel <span>Wed </span>
     </h1>
      <nav>
+        <!--Creamos este listado con los links que permite crear el cambio de la pagina  -->
         <ul>
             <li><a href="index.html">INICIO</a></li>
             <li><a href="nosotros.html">NOSOTROS</a></li>
@@ -23,5 +22,34 @@
      
     </ul>
     </nav>
+</head>
+<body>
+    <!-- hora sigue la portada con la imagen  -->
+     <section>
+        <!--Esta apartado es de la imagen, pero todavia no se ve porque la iamgen se pone en el CSS
+        que seria como un fondo, entonces solo sera el apartado del texto  -->
+        <p>
+            Expertos de la Tecnologías Web
+        </p>
+     </section>
+     <section>
+        <p>
+            Creamos sitios web modernos,rápidos y fáciles de
+             usar para que tu negocio llegue a más clientes
+        </p>
+     </section>
+     <!-- ahora seguimos con el apartado de suscripcion, la dividimos con un section para devidir el 
+      tema pero que siga con relación al tema que estamos viendo  -->
+<section>
+    <h2>Suscríbete a nuestro boletín </h2>
+    <!-- con la etiqueda de form agrupamos un campo y el botón -->
+    <form > 
+        <!-- Permite ingresar el correo electronico  -->
+        <input type="email"
+        placeholder="ingresa tu correo electronico ">
+        <!--Representa el boton  para enviar el formulario  -->
+        <button type="submit">Suscríbete</button>
+    </form>
+</section>
 </body>
 </html>
