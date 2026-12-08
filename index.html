@@ -1,80 +1,82 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Granphel Web|inicio</title>
-    <link rel="stylesheet" href="estilos.css">
-    <!-- ahora vamos a empezar con el encabezado de la pagina, que seria la estructura visual -->
-     <h1>
-        <!--Creamos este apartado,Que pueda navegar entre los otros apartados  -->
-        Granphel <span>Wed </span>
-    </h1>
-     <nav>
-        <!--Creamos este listado con los links que permite crear el cambio de la pagina  -->
-        <ul>
-            <li><a href="index.html">INICIO</a></li>
-            <li><a href="nosotros.html">NOSOTROS</a></li>
-            <li><a href="servicios.html">SERVICIOS</a></li>
-            <li><a href="contacto.html">contacto</a></li>
-        </ul>
-     </nav>
-     
-    </ul>
-    </nav>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Graphel Web</title>
+  <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
-    <!-- hora sigue la portada con la imagen  -->
-     <section>
-        <!--Esta apartado es de la imagen, pero todavia no se ve porque la iamgen se pone en el CSS
-        que seria como un fondo, entonces solo sera el apartado del texto  -->
-        <p>
-            Expertos de la Tecnologías Web
-        </p>
-     </section>
-     <section>
-        <p>
-            Creamos sitios web modernos,rápidos y fáciles de
-             usar para que tu negocio llegue a más clientes
-        </p>
-     </section>
-     <!-- ahora seguimos con el apartado de suscripcion, la dividimos con un section para devidir el 
-      tema pero que siga con relación al tema que estamos viendo  -->
-<section>
-    <h2>Suscríbete a nuestro boletín </h2>
-    <!-- con la etiqueda de form agrupamos un campo y el botón -->
-    <form > 
-        <!-- Permite ingresar el correo electronico  -->
-        <input type="email"
-        placeholder="ingresa tu correo electronico ">
-        <!--Representa el boton  para enviar el formulario  -->
+
+  <!-- ENCABEZADO (Igual que en las otras páginas) -->
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <a class="logo" href="index.html">Graphel <span>Web</span></a>
+      <nav class="menu">
+        <!-- Aquí va la clase "activo" porque estamos en Inicio -->
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PORTADA (Hero) - SOLO EN INICIO -->
+  <section class="portada">
+    <div class="contenedor">
+      <h1>Expertos en Tecnologías Web</h1>
+      <p>Creamos sitios web modernos, rápidos y fáciles de usar para que tu negocio llegue a más clientes.</p>
+    </div>
+  </section>
+
+  <!-- FRANJA DEL BOLETÍN (Igual que en las otras páginas) -->
+  <section class="boletin">
+    <div class="contenedor barra">
+      <h2>Suscríbete a nuestro boletín</h2>
+      <form action="#">
+        <input type="email" placeholder="Ingresa tu correo electrónico">
         <button type="submit">Suscríbete</button>
-    </form>
-</section>
-<!-- Creamos una sección nueva que contega 3 columnas donde va organizadas las imagenes  -->
- <section>
-    <!-- Creamos las 3 columnas con sus respectivas imagenes y descripciones para que sea claro  -->
-    <div>
-        <img src="imagenes/logo_html.png" alt="">
-        <h3>HTML 5</h3>
-        <p>Estructura semántica y accesible y pensada <br>
-        para que los cuscadores y las personas <br>
-         entiendan tu contenido </p>
+      </form>
     </div>
-    <div>
-        <img src="imagenes/logo_css.png" alt="">
-        <h3>CSS 3</h3>
-        <p>Estos estilos limpios y organizados <br>
-        que mantienen una identidad visual coherente <br>
-        en todas las páginas 
-        </p>
+  </section>
+
+  <!-- COLUMNAS DE INICIO -->
+  <main class="columnas-inicio">
+    <div class="contenedor">
+      <div class="tres-columnas">
+        
+        <!-- Columna 1: HTML5 -->
+        <div class="columna">
+          <img src="imagenes/logo_html.png" alt="Logo HTML5">
+          <h3>HTML5</h3>
+          <p>Estructura semántica y accesible, pensada para que los buscadores y las personas entiendan tu contenido.</p>
+        </div>
+
+        <!-- Columna 2: CSS3 -->
+        <div class="columna">
+          <img src="imagenes/logo_css.png" alt="Logo CSS3">
+          <h3>CSS3</h3>
+          <p>Estilos limpios y organizados que mantienen una identidad visual coherente en todas las páginas.</p>
+        </div>
+
+        <!-- Columna 3: Diseño Gráfico -->
+        <div class="columna">
+          <img src="imagenes/logo_brush.png" alt="Logo Diseño Gráfico">
+          <h3>Diseño Gráfico</h3>
+          <p>Logotipos, paletas de color y piezas gráficas que comunican la personalidad de tu marca.</p>
+        </div>
+
+      </div>
     </div>
-    <div>
-        <img src="imagenes/logo_brush.png" alt="">
-        <h3>Diseño Gráfico</h3>
-        <p>Logo tipos, papeletas de colores y piezas graficas <br>
-        que comunican  la personalidad de tu marca </p>
-    </div>
- </section>
+  </main>
+
+  <!-- PIE DE PÁGINA (Igual que en las otras páginas) -->
+  <footer class="pie">
+    <p>Graphel Web © 2026. Todos los derechos reservados.</p>
+  </footer>
+
 </body>
 </html>
